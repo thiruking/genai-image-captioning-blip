@@ -92,18 +92,14 @@ demo.launch(share=True)
 ### OUTPUT:
 
 **Model Prediction Output (Sample URL):**
-```text
-Input Image URL: https://free-images.com/lg/9e46/white_bengal_tiger_tiger_0.jpg
+<img width="1045" height="452" alt="Screenshot 2026-12-01 185307" src="https://github.com/user-attachments/assets/8c85525c-5b1f-4ae8-b0dc-64fd54523d84" />
 
-[{'generated_text': 'a white tiger laying on the ground'}]
-```
 
 **Gradio Interface Output:**
-```text
-Colab notebook detected. To show errors in colab notebook, set debug=True in launch()
-* Running on public URL: https://8c0b158ff6e8c0d480.gradio.live
-```
-- Uploaded an image in the Gradio UI (`Image Captioning with BLIP`) and received an accurate descriptive caption in the **Caption** textbox.
+<img width="1591" height="612" alt="Screenshot 2026-12-01 184140" src="https://github.com/user-attachments/assets/701b4d44-c611-4251-bdd4-cd1a832c64d5" />
+<img width="1048" height="632" alt="Screenshot 2026-12-01 183828" src="https://github.com/user-attachments/assets/2417888c-337e-448b-a122-fbfb8a758bc7" />
+<img width="966" height="615" alt="Screenshot 2026-12-01 184236" src="https://github.com/user-attachments/assets/744e2236-70cf-4c6c-aa2e-f06e362c3911" />
+
 
 ### RESULT:
 Thus, the Image Captioning prototype using the `Salesforce/blip-image-captioning-base` BLIP model and Gradio framework (`EX06_GENAI.ipynb`) was successfully designed, executed, and verified. The application accurately generates natural-language captions for both image URLs and user-uploaded images.
